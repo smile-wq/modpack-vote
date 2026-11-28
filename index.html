@@ -211,6 +211,14 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   * { transition: none !important; scroll-behavior: auto !important; }
 }
 
+/* poll link */
+.cta-row { margin: 6px 0 0; }
+.vote-cta { display: inline-flex; align-items: center; padding: 10px 22px; border-radius: 4px; background: var(--accent); color: var(--accent-ink); font-size: 15px; font-weight: 600; text-decoration: none; }
+.vote-cta:hover { filter: brightness(1.08); }
+.vote-cta:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.cta-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 20px clamp(16px, 3vw, 28px); background: var(--sunk); border-radius: var(--r); }
+.cta-end p { font-size: 16px; }
+
 /* base reset */
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; }
@@ -224,12 +232,13 @@ img { max-width: 100%; }
   <header class="top">
     <p class="eyebrow">下期玩什么 · 7 个备选整合包</p>
     <h1>整合包服选包</h1>
-    <p class="lede">把备选文件夹里的 7 个整合包理了一遍：末日丧尸、宝可梦种田、每 5 分钟洗牌的混沌世界、500 倍杠杆炒外汇、硬核抽象受苦、3D 泰拉瑞亚，还有 MC 26.3 太空漫游。先看看各自的玩法，挑最想玩的两个。</p>
+    <p class="lede">把备选文件夹里的 7 个整合包理了一遍：末日丧尸、宝可梦种田、每 5 分钟洗牌的混沌世界、500 倍杠杆炒外汇、硬核抽象受苦、3D 泰拉瑞亚，还有 MC 26.3 太空漫游。先看看各自的玩法，再给最想玩的两个投票。</p>
     <ul class="facts">
       <li><b>4</b> 个基于 1.20.1</li>
       <li>版本跨度 <b>1.12.2 → 26.3</b></li>
       <li>模组体量 <b>46 – 393</b></li>
     </ul>
+    <p class="cta-row"><a class="vote-cta" href="https://wj.qq.com/s2/28863294/uqw8/" target="_blank" rel="noopener noreferrer">去投票 · 每人选两个</a></p>
   </header>
 
 
@@ -534,6 +543,11 @@ img { max-width: 100%; }
 
     </div>
   </section>
+
+  <div class="cta-end">
+    <p>看完了？去给最想玩的两个整合包投票。</p>
+    <a class="vote-cta" href="https://wj.qq.com/s2/28863294/uqw8/" target="_blank" rel="noopener noreferrer">去投票</a>
+  </div>
 
   <footer>
     <p>版本和模组数提取自各压缩包内的清单文件（manifest.json、modrinth.index.json、modlist.html），更新于 2026-11-28。带 ≈ 的模组数已剔除光影与资源包，仅作大致参考。参考图多取自各整合包自带的主菜单素材，超限征伐展示的是《FX战士久留美》模组自带的角色头像，无界寰宇与凝视屎渊配图来自 BBSMC 发布页。</p>
